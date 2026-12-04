@@ -16,20 +16,21 @@
 
 ## Kids Junior — parcialmente implementado
 
-- [x] Formas e cores com tentativas sem penalidade.
+- [x] Formas e cores com 12 desafios de identificação e arrastar/soltar, sempre com alternativa de toque.
 - [x] Animais e sons com instrução falada e alternativas visuais.
+- [x] Oito animais domésticos, da fazenda e selvagens, com alternativas variáveis.
 - [x] Desenho livre em Canvas com paleta, borracha, preenchimento e limpeza.
 - [x] Desenho livre com paleta e galeria por perfil guardada no IndexedDB e incluída no backup.
-- [x] Modelos locais de casa, sol e flor; desfazer e refazer.
-- [ ] Áudios locais de animais e formas arrastáveis; atualmente a fala em pt-BR usa síntese do navegador como alternativa.
+- [x] Sete modelos locais para pintura, incluindo casa, sol, flor, carro, gato, borboleta e formas; desfazer e refazer.
+- [ ] Gravações locais de sons de animais; as falas curtas usam síntese pt-BR do navegador.
 
 ## Kids Explorer — parcialmente implementado
 
-- [x] Aventura matemática com as quatro operações, comparação, sequência e problema contextualizado em progressão por etapas.
+- [x] Aventura matemática com questões geradas em cinco mundos de dificuldade, quatro operações, comparação, sequências, problemas e dicas.
 - [x] Alternativas matemáticas embaralhadas por etapa e celebração animada com explicação e habilidade praticada.
-- [x] Labirinto com três mapas fixos solucionáveis, controles por toque e teclado.
-- [x] Tabuleiro do robô com obstáculos, comando de coleta, sequência editável e execução passo a passo.
-- [ ] Geração procedural de labirintos, repetição/edição mais avançada do programa e depuração passo a passo.
+- [x] Labirintos gerados em três tamanhos, com solução garantida e controles por toque e teclado.
+- [x] Tabuleiro do robô com obstáculos, fila editável, execução passo a passo, destaque de comandos, repetição simples e explicação de erros.
+- [ ] Blocos de repetição para sequências inteiras e missões progressivas de depuração no jogo do robô.
 
 ## Área parental e homologação — parcialmente implementadas
 
