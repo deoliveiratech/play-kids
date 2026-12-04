@@ -5,7 +5,7 @@
 - React + TypeScript strict + Vite; React Router mantém URL de jogo e retorno navegáveis.
 - `src/core/catalog.ts` é o registro de metadados. O módulo de jogos é importado sob demanda.
 - `src/core/storage.ts` concentra o acesso IndexedDB via `idb`, com um estado versionado e cópia de dados padrão.
-- `src/core/audio.ts` gerencia síntese em português e feedback sonoro Web Audio, controlados pelo perfil ativo.
+- `src/core/audio.ts` gerencia síntese em português e feedback sonoro Web Audio, controlados pelo perfil ativo; a preferência de voz guarda o `voiceURI` do navegador e retorna à voz padrão quando indisponível.
 - `src/types.ts` define os contratos de perfil, progresso e catálogo.
 - A camada de apresentação não chama serviços de terceiros. Não há backend nem coleta remota.
 - O plugin PWA gera manifest e service worker com precache dos assets de build; atualização é solicitada, não forçada durante uma partida.

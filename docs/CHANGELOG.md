@@ -8,7 +8,8 @@
 - Pintura com modelos locais, preenchimento por toque, borracha e histórico de desfazer/refazer.
 - Aventura matemática com comparação, sequência e problema contextualizado; três mapas de labirinto.
 - Alternativas da aventura matemática embaralhadas a cada etapa e feedback comemorativo animado com explicação do raciocínio e da habilidade praticada.
-- Jogos ampliados: desafios de formas e cores com arrastar ou tocar, oito animais, sete desenhos locais, aventura matemática gerada em cinco níveis, labirintos procedurais solucionáveis e robô com execução visível, repetição simples e explicação de erros.
+- Jogos ampliados: desafios de formas e cores com arrastar ou tocar, oito animais, sete desenhos locais, aventura matemática gerada em cinco níveis, labirintos procedurais solucionáveis e robô com três missões progressivas, blocos de repetição e depuração visual.
+- Seleção e prévia por perfil das vozes em português oferecidas pelo navegador, com retorno automático à voz padrão quando a voz salva não estiver disponível.
 - Exclusão de dados locais também limpa os registros de tempo.
 
 ## 0.1.0 — implementação inicial

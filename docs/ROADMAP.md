@@ -13,6 +13,7 @@
 - [x] Preferências básicas, edição e exclusão de perfil, e habilitação de jogos por perfil.
 - [x] Preferência individual de áudio controla a fala de animais.
 - [x] Audio Manager compartilhado com sons de interação e volume/silenciamento por perfil; fala de animais usa síntese do navegador.
+- [x] Responsáveis podem escolher e pré-escutar uma voz em português disponibilizada pelo navegador para cada perfil.
 
 ## Kids Junior — parcialmente implementado
 
@@ -22,15 +23,14 @@
 - [x] Desenho livre em Canvas com paleta, borracha, preenchimento e limpeza.
 - [x] Desenho livre com paleta e galeria por perfil guardada no IndexedDB e incluída no backup.
 - [x] Sete modelos locais para pintura, incluindo casa, sol, flor, carro, gato, borboleta e formas; desfazer e refazer.
-- [ ] Gravações locais de sons de animais; as falas curtas usam síntese pt-BR do navegador.
+- [ ] Gravações locais de sons de animais; as falas curtas usam síntese pt-BR do navegador, com escolha da voz quando suportada.
 
 ## Kids Explorer — parcialmente implementado
 
 - [x] Aventura matemática com questões geradas em cinco mundos de dificuldade, quatro operações, comparação, sequências, problemas e dicas.
 - [x] Alternativas matemáticas embaralhadas por etapa e celebração animada com explicação e habilidade praticada.
 - [x] Labirintos gerados em três tamanhos, com solução garantida e controles por toque e teclado.
-- [x] Tabuleiro do robô com obstáculos, fila editável, execução passo a passo, destaque de comandos, repetição simples e explicação de erros.
-- [ ] Blocos de repetição para sequências inteiras e missões progressivas de depuração no jogo do robô.
+- [x] Tabuleiro do robô com obstáculos, três missões progressivas, fila editável, execução passo a passo, destaque de comandos, blocos de repetição e explicação de erros.
 
 ## Área parental e homologação — parcialmente implementadas
 

@@ -4,11 +4,14 @@ class AudioManager {
   private context: AudioContext | null = null;
   private enabled = true;
   private volume = 0.16;
+  private voiceURI = '';
 
   setEnabled(enabled: boolean) { this.enabled = enabled; if (!enabled) this.stopSpeech(); }
   setVolume(volume: number) { this.volume = Math.max(0, Math.min(1, volume)); }
+  setVoice(voiceURI?: string) { this.voiceURI = voiceURI ?? ''; }
+  getVoices(): SpeechSynthesisVoice[] { return typeof window !== 'undefined' && 'speechSynthesis' in window ? window.speechSynthesis.getVoices() : []; }
   stopSpeech() { if ('speechSynthesis' in window) window.speechSynthesis.cancel(); }
-  speak(text: string) { if (!this.enabled || this.volume === 0 || !('speechSynthesis' in window)) return; this.stopSpeech(); const message = new SpeechSynthesisUtterance(text); message.lang = 'pt-BR'; message.volume = this.volume; window.speechSynthesis.speak(message); }
+  speak(text: string) { if (!this.enabled || this.volume === 0 || typeof window === 'undefined' || !('speechSynthesis' in window)) return; this.stopSpeech(); const message = new SpeechSynthesisUtterance(text); const voice=this.getVoices().find(option=>option.voiceURI===this.voiceURI);message.lang=voice?.lang||'pt-BR';if(voice)message.voice=voice;message.volume = this.volume; window.speechSynthesis.speak(message); }
   play(cue: AudioCue) {
     if (!this.enabled || this.volume === 0 || typeof window === 'undefined') return;
     const Context = window.AudioContext;
