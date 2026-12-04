@@ -36,3 +36,5 @@ Perfis, progresso, desenhos e tempo diário ficam no IndexedDB deste navegador. 
 ## Limitações da versão
 
 Este incremento implementa um MVP funcional inicial, mas alguns itens do plano ainda estão pendentes: veja `docs/ROADMAP.md`. A síntese de voz depende do navegador e não é garantida offline em todos os dispositivos. Os desenhos são armazenados no IndexedDB local e devem ser incluídos em backups periódicos.
+
+Made with love S2
