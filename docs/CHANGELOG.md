@@ -1,0 +1,18 @@
+# Changelog
+
+## Melhorias pós-MVP
+
+- Limite diário de uso com persistência IndexedDB, coordenação entre abas e pausa quando a aplicação fica oculta.
+- Extensão dos limites somente pela área parental e aviso de tempo restante.
+- Audio Manager local com efeitos leves, síntese pt-BR e volume/mute por perfil.
+- Pintura com modelos locais, preenchimento por toque, borracha e histórico de desfazer/refazer.
+- Aventura matemática com comparação, sequência e problema contextualizado; três mapas de labirinto.
+- Alternativas da aventura matemática embaralhadas a cada etapa e feedback comemorativo animado com explicação do raciocínio e da habilidade praticada.
+- Exclusão de dados locais também limpa os registros de tempo.
+
+## 0.1.0 — implementação inicial
+
+- Base React/Vite/TypeScript com PWA e carregamento lazy dos jogos.
+- Perfis Kids Junior e Kids Explorer, dashboard e catálogo.
+- Seis atividades jogáveis, persistência local de progresso e primeira área parental.
+- Documentação de produto, arquitetura, roadmap, design e extensão de jogos.
