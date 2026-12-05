@@ -6,10 +6,12 @@
 - `src/core/catalog.ts` é o registro de metadados. O módulo de jogos é importado sob demanda.
 - Conhecimentos do Mundo mantém perguntas e explicações de geografia em dados locais no módulo de jogos; não consulta serviços externos.
 - `src/core/storage.ts` concentra o acesso IndexedDB via `idb`, com um estado versionado e cópia de dados padrão.
+- O scaffold Supabase contém cliente opcional via `VITE_SUPABASE_URL`/`VITE_SUPABASE_ANON_KEY` e migrations com RLS, mas nenhuma tela ou rotina da aplicação sincroniza dados ainda; IndexedDB segue como armazenamento ativo.
 - A leitura local migra uma vez os jogos de geografia para perfis existentes a partir de 7 anos, sem alterar outras preferências; `gameCatalogVersion` evita reativar jogos que responsáveis desabilitarem depois.
 - `src/core/audio.ts` gerencia síntese em português e feedback sonoro Web Audio, controlados pelo perfil ativo; a preferência de voz guarda o `voiceURI` do navegador e retorna à voz padrão quando indisponível.
 - `src/types.ts` define os contratos de perfil, progresso e catálogo.
-- A camada de apresentação não chama serviços de terceiros. Não há backend nem coleta remota.
+- Fora da área dos responsáveis, a camada de apresentação não chama serviços externos. A autenticação Supabase e a sincronização familiar só começam por ação explícita do responsável.
+- O schema remoto contém o catálogo seedado e separa famílias, perfis, preferências, atividades, conquistas, uso diário e metadados de desenhos. PNGs usam bucket privado. O PIN parental não é incluído. A sincronização mescla atividades/conquistas/desenhos e usa os valores locais para conflitos de perfil/configurações.
 - O plugin PWA gera manifest e service worker com precache dos assets de build; atualização é solicitada, não forçada durante uma partida.
 
 ## Fluxo principal

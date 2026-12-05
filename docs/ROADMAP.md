@@ -14,6 +14,8 @@
 - [x] Preferência individual de áudio controla a fala de animais.
 - [x] Audio Manager compartilhado com sons de interação e volume/silenciamento por perfil; fala de animais usa síntese do navegador.
 - [x] Responsáveis podem escolher e pré-escutar uma voz em português disponibilizada pelo navegador para cada perfil.
+- [x] Scaffold de autenticação de responsáveis e sincronização manual Supabase com RLS, bucket privado e mesclagem local/cloud.
+- [ ] Revisar consentimento, exclusão de conta/dados remotos e política de conflitos antes de produção; aplicar migration de chaves de sincronização em projetos já existentes.
 
 ## Kids Junior — parcialmente implementado
 

@@ -1,6 +1,6 @@
 # PlayKids — produto
 
-PlayKids é uma plataforma local-first de jogos educativos e recreativos, sem publicidade e adequada para duas faixas de idade iniciais. A experiência prioriza descoberta, criatividade e tentativas sem punição. O conteúdo não depende de contas ou serviços remotos.
+PlayKids é uma plataforma local-first de jogos educativos e recreativos, sem publicidade e adequada para duas faixas de idade iniciais. A experiência prioriza descoberta, criatividade e tentativas sem punição. O uso diário continua funcionando sem conta; responsáveis podem iniciar uma sincronização familiar manual com Supabase.
 
 ## Público e proposta
 
