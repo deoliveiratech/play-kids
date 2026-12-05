@@ -2,8 +2,8 @@ import { describe, expect, it } from 'vitest';
 import { catalog } from './catalog';
 
 describe('catalog', () => {
-  it('registers six enabled games with unique identifiers and useful age ranges', () => {
-    expect(catalog).toHaveLength(6);
+  it('registers seven enabled games with unique identifiers and useful age ranges', () => {
+    expect(catalog).toHaveLength(7);
     expect(new Set(catalog.map(game => game.id)).size).toBe(catalog.length);
     for (const game of catalog) {
       expect(game.enabled).toBe(true);
@@ -14,6 +14,6 @@ describe('catalog', () => {
   });
   it('covers the junior and explorer age groups', () => {
     expect(catalog.filter(game => game.category === 'junior').map(game => game.id)).toEqual(['shapes', 'animals', 'coloring']);
-    expect(catalog.filter(game => game.category === 'explorer').map(game => game.id)).toEqual(['math', 'maze', 'robot']);
+    expect(catalog.filter(game => game.category === 'explorer').map(game => game.id)).toEqual(['math', 'maze', 'robot', 'knowledge']);
   });
 });

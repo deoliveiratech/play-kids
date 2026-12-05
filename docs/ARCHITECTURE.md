@@ -4,6 +4,7 @@
 
 - React + TypeScript strict + Vite; React Router mantém URL de jogo e retorno navegáveis.
 - `src/core/catalog.ts` é o registro de metadados. O módulo de jogos é importado sob demanda.
+- Conhecimentos do Mundo mantém perguntas e explicações de geografia em dados locais no módulo de jogos; não consulta serviços externos.
 - `src/core/storage.ts` concentra o acesso IndexedDB via `idb`, com um estado versionado e cópia de dados padrão.
 - `src/core/audio.ts` gerencia síntese em português e feedback sonoro Web Audio, controlados pelo perfil ativo; a preferência de voz guarda o `voiceURI` do navegador e retorna à voz padrão quando indisponível.
 - `src/types.ts` define os contratos de perfil, progresso e catálogo.

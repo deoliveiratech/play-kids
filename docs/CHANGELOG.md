@@ -2,6 +2,8 @@
 
 ## Melhorias pós-MVP
 
+- Novo jogo Conhecimentos do Mundo: trilha de geografia offline com dez desafios sobre continentes, oceanos e países, alternativas acessíveis e explicações após o acerto.
+
 - Limite diário de uso com persistência IndexedDB, coordenação entre abas e pausa quando a aplicação fica oculta.
 - Extensão dos limites somente pela área parental e aviso de tempo restante.
 - Audio Manager local com efeitos leves, síntese pt-BR e volume/mute por perfil.

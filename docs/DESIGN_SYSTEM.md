@@ -10,6 +10,7 @@ Interface clara e acolhedora, com fundos creme, roxo de ação, coral de destaqu
 - Raio de cartão: 18–29 px; botões de toque: mínimo aproximado 40 px; espaçamento baseado em 4/8 px.
 - Tipografia arredondada com fallback de sistema, pesos fortes em títulos e instruções curtas.
 - Cartões de jogo, filtros, botões de ação, controles de jogo, mensagens positivas e estados de foco visíveis.
+- Perguntas de conhecimentos gerais usam ilustração local, alternativas grandes em cartões e explicação positiva após a resposta correta.
 - Layout mobile-first com adaptação a telas estreitas e respeito à preferência por movimento reduzido.
 
 Os estilos estão centralizados em `src/styles.css`. A fonte é baseada em fontes de sistema para não exigir requisições externas.

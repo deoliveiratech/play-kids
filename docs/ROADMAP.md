@@ -31,6 +31,7 @@
 - [x] Alternativas matemáticas embaralhadas por etapa e celebração animada com explicação e habilidade praticada.
 - [x] Labirintos gerados em três tamanhos, com solução garantida e controles por toque e teclado.
 - [x] Tabuleiro do robô com obstáculos, três missões progressivas, fila editável, execução passo a passo, destaque de comandos, blocos de repetição e explicação de erros.
+- [x] Conhecimentos do Mundo com primeira trilha offline de geografia: continentes, oceanos e países, com alternativas, explicações e conclusão em dez desafios.
 
 ## Área parental e homologação — parcialmente implementadas
 

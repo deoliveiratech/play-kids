@@ -6,4 +6,5 @@ export const catalog: GameDefinition[] = [
   { id: 'math', name: 'Aventura Matemática', description: 'Resolva desafios para explorar a ilha.', category: 'explorer', minAge: 7, recommendedMaxAge: 12, emoji: '🧭', skills: ['Matemática', 'Resolução de problemas'], enabled: true },
   { id: 'maze', name: 'Labirinto do Tesouro', description: 'Encontre a saída e descubra o tesouro.', category: 'explorer', minAge: 7, recommendedMaxAge: 12, emoji: '🗺️', skills: ['Planejamento', 'Raciocínio lógico'], enabled: true },
   { id: 'robot', name: 'Programe o Robô', description: 'Organize comandos e guie o robô.', category: 'explorer', minAge: 7, recommendedMaxAge: 12, emoji: '🤖', skills: ['Algoritmos', 'Planejamento'], enabled: true },
+  { id: 'knowledge', name: 'Conhecimentos do Mundo', description: 'Explore continentes, oceanos e países.', category: 'explorer', minAge: 7, recommendedMaxAge: 12, emoji: '🌍', skills: ['Geografia', 'Conhecimentos gerais', 'Leitura'], enabled: true },
 ];
