@@ -2,10 +2,10 @@ import { openDB } from 'idb';
 import type { AppData } from '../types';
 const defaults: AppData = { version: 1, players: [
   { id: 'junior', nickname: 'Kids Junior', age: 3, avatar: '🐰', theme: 'peach', enabledGames: ['shapes', 'animals', 'coloring'], sound: true, volume: 65, level: 1, activities: [], achievements: [], drawings: [] },
-  { id: 'explorer', nickname: 'Kids Explorer', age: 8, avatar: '🦊', theme: 'sky', enabledGames: ['math', 'maze', 'robot'], sound: true, volume: 65, level: 1, activities: [], achievements: [], drawings: [] },
+  { id: 'explorer', nickname: 'Kids Explorer', age: 8, avatar: '🦊', theme: 'sky', enabledGames: ['math', 'maze', 'robot', 'knowledge'], sound: true, volume: 65, level: 1, activities: [], achievements: [], drawings: [] },
 ], activePlayerId: null, settings: { dailyMinutes: 60, sessionMinutes: 30, limitsEnabled: false } };
 const dbPromise = openDB('playkids', 2, { upgrade(db, oldVersion) { if (oldVersion < 1) db.createObjectStore('state'); if (oldVersion < 2) db.createObjectStore('control'); } });
-export async function readData(): Promise<AppData> { try { const db = await dbPromise; const stored = await db.get('state', 'app'); if (!stored) return defaults; const migrated = { ...stored, players: stored.players.map((player: AppData['players'][number]) => ({ ...player, volume: player.volume ?? 65, drawings: player.drawings ?? [] })) } as AppData; await db.put('state', migrated, 'app'); return migrated; } catch { return defaults; } }
+export async function readData(): Promise<AppData> { try { const db = await dbPromise; const stored = await db.get('state', 'app'); if (!stored) return defaults; const migrated = { ...stored, players: stored.players.map((player: AppData['players'][number]) => ({ ...player, enabledGames: player.age >= 7 && !player.enabledGames.includes('knowledge') ? [...player.enabledGames, 'knowledge'] : player.enabledGames, volume: player.volume ?? 65, drawings: player.drawings ?? [] })) } as AppData; await db.put('state', migrated, 'app'); return migrated; } catch { return defaults; } }
 export async function writeData(data: AppData) { try { const db = await dbPromise; await db.put('state', data, 'app'); } catch { /* IndexedDB unavailable: keep this session usable. */ } }
 type ActiveLease = { owner: string; expiresAt: number };
 export type TimeClaim = { allowed: boolean; seconds: number; reason?: 'daily-limit' | 'another-tab' };
