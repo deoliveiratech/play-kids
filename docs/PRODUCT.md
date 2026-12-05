@@ -10,4 +10,4 @@ PlayKids é uma plataforma local-first de jogos educativos e recreativos, sem pu
 
 ## MVP
 
-Seleção e personalização de perfis, catálogo filtrável, sete atividades interativas, progresso individual, área parental básica, IndexedDB e instalação PWA. Conhecimentos do Mundo começa com uma trilha offline de geografia sobre continentes, oceanos e países. A implementação atual é uma primeira versão funcional; lacunas conhecidas estão listadas em `ROADMAP.md`.
+Seleção e personalização de perfis, catálogo filtrável, nove atividades interativas, progresso individual, área parental básica, IndexedDB e instalação PWA. Conhecimentos do Mundo oferece uma trilha offline de geografia; Bandeiras do Mundo aborda bandeiras nacionais, estaduais e municipais; Capitais & Cidades explora capitais e cidades. A implementação atual é uma primeira versão funcional; lacunas conhecidas estão listadas em `ROADMAP.md`.

@@ -2,7 +2,8 @@
 
 ## Melhorias pós-MVP
 
-- Novo jogo Conhecimentos do Mundo: trilha de geografia offline com dez desafios sobre continentes, oceanos e países, alternativas acessíveis e explicações após o acerto.
+- Novo jogo Conhecimentos do Mundo: trilha de geografia offline expandida para três mundos e trinta fases sobre continentes, oceanos, países, capitais e paisagens, com explicações após o acerto.
+- Jogos de geografia separados: Bandeiras do Mundo (países, estados e cidades) e Capitais & Cidades, com desafios locais, quatro alternativas e explicações após o acerto.
 
 - Limite diário de uso com persistência IndexedDB, coordenação entre abas e pausa quando a aplicação fica oculta.
 - Extensão dos limites somente pela área parental e aviso de tempo restante.

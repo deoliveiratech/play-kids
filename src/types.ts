@@ -1,4 +1,4 @@
-export type GameId = 'shapes' | 'animals' | 'coloring' | 'math' | 'maze' | 'robot' | 'knowledge';
+export type GameId = 'shapes' | 'animals' | 'coloring' | 'math' | 'maze' | 'robot' | 'knowledge' | 'flags' | 'cities';
 export type GameDefinition = { id: GameId; name: string; description: string; category: 'junior' | 'explorer'; minAge: number; recommendedMaxAge: number; emoji: string; skills: string[]; enabled: boolean };
 export type Player = { id: string; nickname: string; age: number; avatar: string; theme: string; enabledGames: GameId[]; sound: boolean; volume: number; voiceURI?: string; level: number; activities: { gameId: GameId; date: string; detail: string }[]; achievements: string[]; drawings: { date: string; image: string }[] };
-export type AppData = { version: 1; players: Player[]; activePlayerId: string | null; settings: { pinHash?: string; pinSalt?: string; dailyMinutes: number; sessionMinutes: number; limitsEnabled: boolean }; }
+export type AppData = { version: 1; players: Player[]; activePlayerId: string | null; settings: { pinHash?: string; pinSalt?: string; dailyMinutes: number; sessionMinutes: number; limitsEnabled: boolean; gameCatalogVersion?: number }; }

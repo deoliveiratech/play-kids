@@ -31,7 +31,9 @@
 - [x] Alternativas matemáticas embaralhadas por etapa e celebração animada com explicação e habilidade praticada.
 - [x] Labirintos gerados em três tamanhos, com solução garantida e controles por toque e teclado.
 - [x] Tabuleiro do robô com obstáculos, três missões progressivas, fila editável, execução passo a passo, destaque de comandos, blocos de repetição e explicação de erros.
-- [x] Conhecimentos do Mundo com primeira trilha offline de geografia: continentes, oceanos e países, com alternativas, explicações e conclusão em dez desafios.
+- [x] Conhecimentos do Mundo com trilha offline de geografia em três mundos e trinta fases: continentes, oceanos, países, capitais e paisagens naturais, com alternativas e explicações.
+- [x] Bandeiras do Mundo com doze desafios offline sobre bandeiras nacionais, estaduais e de cidades.
+- [x] Capitais & Cidades com doze desafios offline sobre capitais e cidades, alternativas acessíveis e explicações após o acerto.
 
 ## Área parental e homologação — parcialmente implementadas
 

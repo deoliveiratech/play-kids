@@ -11,6 +11,10 @@
 
 A primeira trilha é Geografia e usa conteúdo local sobre continentes, oceanos e países. Cada questão tem alternativas visuais/toque, tentativas sem punição e uma explicação após o acerto. Ao introduzir novos temas, mantenha perguntas adequadas à faixa Explorer, revise fatos e preserve o funcionamento offline.
 
+## Bandeiras do Mundo e Capitais & Cidades
+
+São jogos separados. Bandeiras do Mundo apresenta bandeiras nacionais em emoji e desenhos SVG locais para bandeiras estaduais e municipais. Capitais & Cidades pergunta por capitais e associa cidades a países. Ambos usam doze perguntas locais, quatro alternativas, tentativas sem punição e explicações no acerto.
+
 ## Persistência de desenhos
 
 O jogo de pintura recebe `onSaveDrawing(dataUrl)` e envia PNGs locais para o perfil ativo. A galeria limita-se a 30 imagens por perfil; mantenha os arquivos dentro desse teto para evitar consumo excessivo de armazenamento no dispositivo. Novos modelos devem ser desenhados com Canvas/SVG local, sem URLs externas.
