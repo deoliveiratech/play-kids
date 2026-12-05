@@ -94,3 +94,80 @@
 .cloud-auth-fields input{min-width:0;min-height:42px;padding:9px 11px;border:1px solid #d9d0e7;border-radius:11px;background:#fff;color:var(--ink)}
 .cloud-account{overflow-wrap:anywhere;color:var(--muted);font-size:13px}
 @media(max-width:520px){.cloud-auth-fields{grid-template-columns:1fr}}
+/* Home and profile picker: small phones */
+@media(max-width:479px){
+  .app{padding:0 14px}
+  .topbar{height:62px;gap:8px}
+  .brand{gap:7px;font-size:19px;letter-spacing:-.7px}
+  .brand-mark{width:31px;height:31px;border-radius:10px;font-size:20px}
+  .top-actions{min-width:0;gap:3px}
+  .profile-pill{max-width:142px;gap:5px;padding:5px 8px;font-size:11px}
+  .profile-pill span:nth-child(2){max-width:70px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .parent-link{padding:6px;font-size:17px}
+  .welcome{min-height:calc(100svh - 62px);grid-template-columns:minmax(0,1fr);align-content:start;gap:12px;padding:24px 0 28px}
+  .welcome-copy{padding:0 4px;text-align:center}
+  .sparkle{display:none}
+  .welcome-copy .eyebrow{margin-top:5px;font-size:10px}
+  .welcome h1{font-size:clamp(34px,10vw,43px);line-height:1.05;letter-spacing:-1.6px;margin:8px 0 10px}
+  .welcome-sub{max-width:290px;margin:0 auto;font-size:15px;line-height:1.45}
+  .player-picker{width:min(100%,420px);margin:0 auto;padding:16px;border-radius:22px}
+  .player-picker>.eyebrow{margin-bottom:12px;font-size:10px}
+  .player-grid{gap:9px}
+  .player-card{min-width:0;min-height:144px;padding:13px 7px 22px;border-radius:17px}
+  .player-avatar{font-size:48px}
+  .player-card strong{max-width:100%;font-size:14px;overflow-wrap:anywhere}
+  .player-card small{font-size:9px;line-height:1.25}
+  .tiny-parent{margin-top:14px;min-height:40px}
+  .dashboard{padding:14px 0 26px}
+  .hero{min-height:190px;padding:22px 18px;border-radius:22px}
+  .hero h1{max-width:72%;font-size:clamp(23px,7.3vw,30px);line-height:1.08;letter-spacing:-1px}
+  .hero>div:first-child>p:last-child{max-width:70%;font-size:12px;line-height:1.4}
+  .hero-character{right:1%;bottom:-8px;font-size:clamp(72px,23vw,100px)}
+  .hero-character span{right:-18px;font-size:27px}
+  .catalog-head{margin:23px 0 13px;gap:10px}
+  .catalog-head h2{font-size:21px}
+  .filters{max-width:100%;flex-wrap:wrap}
+  .filters button{min-height:40px;padding:7px 11px}
+  .game-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .game-card{min-width:0;min-height:210px;padding:14px 12px 42px;border-radius:17px}
+  .game-emoji{font-size:34px}
+  .game-card strong{font-size:14px;line-height:1.25;overflow-wrap:anywhere}
+  .game-desc{display:-webkit-box;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-height:1.35}
+  .skill-tags{max-width:100%;font-size:9px;line-height:1.3;overflow-wrap:anywhere}
+  .play-cta{right:12px;bottom:10px}
+}
+/* Tablet portrait uses a single-column welcome and a two-column game catalog. */
+@media (min-width:480px) and (max-width:760px) and (orientation:portrait){
+  .app{padding-left:clamp(18px,4vw,30px);padding-right:clamp(18px,4vw,30px)}
+  .welcome{min-height:calc(100svh - 68px);grid-template-columns:minmax(0,1fr);align-content:start;gap:18px;padding:clamp(18px,4svh,34px) 0 30px}
+  .welcome-copy{padding:0;text-align:center}
+  .sparkle{display:none}
+  .welcome h1{font-size:clamp(40px,7vw,52px);letter-spacing:-1.8px;margin:8px 0 12px}
+  .welcome-sub{margin:0 auto}
+  .player-picker{width:min(100%,500px);margin:0 auto;padding:clamp(20px,4vw,28px)}
+  .player-card{min-height:clamp(150px,24svh,190px)}
+  .dashboard{padding:20px 0 28px}
+  .hero{min-height:210px;padding:28px clamp(24px,5vw,38px)}
+  .hero h1{max-width:68%;font-size:clamp(27px,4.5vw,34px)}
+  .hero>div:first-child>p:last-child{max-width:66%}
+  .hero-character{right:3%;font-size:clamp(92px,16vw,125px)}
+  .catalog-head{align-items:center}
+  .filters{flex-wrap:wrap;justify-content:flex-end}
+  .game-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .game-card{min-height:220px;padding:18px 16px 42px}
+}
+@media (min-width:480px) and (max-width:760px) and (orientation:landscape){
+  .welcome{min-height:auto;grid-template-columns:minmax(0,.9fr) minmax(300px,1.1fr);align-content:center;gap:clamp(18px,3vw,30px);padding:18px 0 25px}
+  .welcome-copy{padding:0 0 0 5px}
+  .welcome h1{font-size:clamp(34px,5vw,44px);letter-spacing:-1.5px}
+  .sparkle{display:none}
+  .player-picker{padding:18px}
+  .player-card{min-height:130px;padding-top:12px}
+  .player-avatar{font-size:45px}
+}
+@media(max-width:360px){
+  .game-grid{grid-template-columns:minmax(0,1fr)}
+  .game-card{min-height:190px;padding:15px 16px 42px}
+  .hero{min-height:180px;padding:20px 15px}
+  .hero h1{max-width:75%;font-size:23px}
+}
